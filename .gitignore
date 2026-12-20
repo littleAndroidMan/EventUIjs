@@ -404,3 +404,7 @@ src/dist/evui.min.js
 
 EventUIBuild/launchSettings.json
 /build/EventUIBuild/Properties/launchSettings.json
+
+# Per-machine Claude Code files written by local-workspaces/setup.ps1
+CLAUDE.local.md
+.claude/skills/eventui-port
